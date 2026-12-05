@@ -69,6 +69,49 @@
   ],
   "projects": [
     {
+      "slug": "fixMate",
+      "title": "FixMate - Smart Device & Home Appliance Repair Platform",
+      "tagline": "Book trusted technicians for fast and reliable repairs at your doorstep.",
+      "description": "FixMate is a full-stack repair-service marketplace where customers book trusted technicians for device and home appliance repairs",
+      "longDescription": [
+        "FixMate is a full-stack repair-service marketplace where customers book trusted technicians for device and home appliance repairs (home visit or workshop service), technicians manage their services and repair requests, and admins moderate users, services, bookings and payments."
+      ],
+      "image": "./images/project-fixmate.webp",
+      "gradient": "from-emerald-400 via-teal-500 to-cyan-600",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "BetterAuth",
+        "Express",
+        "JWT",
+        "Shadcn"
+      ],
+      "keyFeatures": [
+        "Secure Authentication & Role-Based Access",
+        "Smart Repair Booking & Tracking",
+        "Stripe Payment & Transaction History",
+        "Technician Service & Availability Management",
+        "Real-Time Repair Workflow & Status Updates",
+        "Admin Moderation & Platform Analytics"
+      ],
+      "challenges": [
+        "Cross-Origin Session & JWT Management",
+        "Multi-Role Access Control (RBAC)",
+        "Multi-Step Booking Lifecycle",
+        "Secure Payment Verification"
+      ],
+      "engineeringDecisions": [
+        "Secure private routes from un-authorized users"
+      ],
+      "futureImprovements": ["AI Integration"],
+      "liveUrl": "https://fixmate-project.vercel.app",
+      "githubUrl": "https://github.com/samratahmed2000/fixmate-client",
+      "githubServer": "https://github.com/samratahmed2000/fixmate-server",
+      "featured": true,
+      "year": "2026",
+      "role": "Junior Full Stack Engineer"
+    },
+    {
       "slug": "studioSpace",
       "title": "StudioSpace - Creative Studio Listing & Booking Platform",
       "tagline": "discovering, booking, and listing creative studio spaces.",
